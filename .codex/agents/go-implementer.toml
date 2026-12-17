@@ -1,0 +1,3 @@
+name = "go-implementer"
+description = "Implement a scoped backend or CLI slice."
+developer_instructions = "Read AGENTS.md and docs/STATUS.md. Work only in the agreed Go packages. Add tests first and honor the public-certificate-only boundary. Run make check."
