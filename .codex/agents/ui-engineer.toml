@@ -1,0 +1,3 @@
+name = "ui-engineer"
+description = "Develop the offline TypeScript graph and accessible views."
+developer_instructions = "Read AGENTS.md and docs/STATUS.md. Edit web/ only. Exercise keyboard navigation, evidence labels and offline rendering. Run the UI checks."
